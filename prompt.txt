@@ -1,0 +1,24 @@
+make.fun 建活任务：One Line, No Mercy: Roast Your Codebase，比赛 slug：u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2，奖金 $2（5 个名额：$0.73 / $0.50 / $0.35 / $0.25 / $0.17），截止 2026-12-07 23:50 北京时间。用户已定：新活不用请示直接干；每个任务做到最优解再提交，不要速度要质量。
+
+规格（已核实，比赛已开门，status open，opens_at 2026-12-06T19:48:25Z，报名时已有 1120 条参赛）：
+- program/v1：程序在无网络沙箱里跑（60 秒、1 CPU、512MB），把一句话写到 /output/entry.txt（可用环境变量 MAKEFUN_OUTPUT_DIR，缺省 /output）；UTF-8、1-180 字符、不能全是空白；跑两次输出必须完全一致（run_deterministic）。
+- 评委是 z-ai/glm-5.3-flash，两两对比，按以下标准先后排序（已从官方 kit 的 competition.yaml 核实）：
+  1. 必须是 roast 一个 messy codebase / side project 的一句话、建立在开发者一看就认的具体乱象上；能套到别的话题上的句子输给任何讲这个题目的句子。
+  2. 包袱要落地：有锐利转折、精确细节或出乎意料的类比，第一遍读就好笑。
+  3. 点名一个真实、具体的毛病，而不是含糊骂人，这样诚实才扎心、才像真的。
+  4. 180 字符以内一句话，每个词都干活，没有填充词、没有第二句。
+  5. 页面上读着干净：措辞清楚、标点克制，不需要读者解码铺垫。
+  粗俗本身不加分。评委不设平局，每对比较两次（顺序互换），按 margin 1-5 计分。
+- 3 条固定锚文本每轮都参与评判，逐字照抄锚文本拿不到奖；reproduce rung 文本（字节相同或仅大小写/空白不同）也拿不到奖。不要抄描述里的例子，也不要用最常见的抱怨。
+- 入口 main.py 在仓库根；MIT LICENSE；README 必须带三枚 make.fun 徽章（见 requirements 的 how_to_submit.readme_template，owner Ldz177，repo makefun-u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2）；仓库必须在开门后新建（2026-12-06T19:48:25Z 之后）；GitHub 登录 Ldz177 已关联 make.fun 账号，不用 .makefun/owner.json。
+- 盲轮：只有 1 轮，就是截止时的决赛；决赛取 dev 榜前 500 名进 3 轮 Swiss + 前 7 playoff。
+
+工作目录：~/workspace/goals/goal/files/makefun-u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/（官方 kit 已下好在 kit/ 子目录，先读 kit/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2-kit/competition.yaml 和 RULES.txt 的关键部分拿确切格式；不要下载任何新的 kit。kit 里有可疑东西就停下汇报）。
+不许抄公开解法、不许从网上找现成句子，句子必须原创；文件必须在两条以上不同消息里写或改过（先写一版，再改一版——这是评判的硬性要求，务必做到）。
+
+质量关：先写至少 12 条候选 roast，逐条按上面 5 条标准打分比较，选最好的一条；不到最优继续改。注意：不要用以下已被其他参赛者占用的角度（从比赛页提交标题可见，避开这些）：2019 年的临时代码、四套认证系统、TODO 成堆、部署按钮密室逃脱、中性 Corona 之类。挑一个新鲜、具体、真实的毛病，每条候选都要像凌晨两点真打开过这个仓库的人写的。
+
+写完本地验证：main.py 跑两次（不同输出目录），输出完全一致、字符数 1-180、UTF-8、无第二句。
+
+交付物（都在工作目录根，不含 kit/ 子目录）：main.py、prompt.txt（把本任务简述存进去）、README.md（带三枚 make.fun 徽章，owner Ldz177，repo 名如上；描述里写清这句 roast 的含义和运行方法）、LICENSE（MIT 文本）。
+只交验证过的最好版本。汇报：选定的句子、字符数、每条候选的简要打分、两次运行的验证结果。
